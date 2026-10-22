@@ -1,0 +1,73 @@
+<!-- @dsCard group="Foundations" name="Hello World" subtitle="Mi primer componente en Pencil" -->
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello World — Renacer Design System</title>
+    <style>
+      :root {
+        --cream: #fdf6f0;
+        --peach: #fef0e4;
+        --terracotta: #c97e5a;
+        --brown: #8b4513;
+        --ink: #3d1c08;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+        background: var(--cream);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 48px;
+      }
+      .card {
+        background: var(--peach);
+        border: 1.5px solid rgba(245, 197, 163, 0.7);
+        border-radius: 24px;
+        padding: 48px 56px;
+        text-align: center;
+        box-shadow: 0 12px 48px rgba(201, 126, 90, 0.18);
+      }
+      .badge {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--terracotta);
+        margin-bottom: 16px;
+      }
+      .title {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 56px;
+        font-weight: 600;
+        line-height: 1.1;
+        color: var(--ink);
+        margin-bottom: 12px;
+      }
+      .title em {
+        color: var(--terracotta);
+        font-style: italic;
+      }
+      .subtitle {
+        font-size: 16px;
+        color: var(--brown);
+        max-width: 320px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <span class="badge">Renacer · Pencil</span>
+      <h1 class="title">Hola, <em>mundo</em> 👋</h1>
+      <p class="subtitle">Mi primer componente sincronizado con Pencil.</p>
+    </div>
+  </body>
+</html>

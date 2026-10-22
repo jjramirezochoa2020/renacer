@@ -2,9 +2,9 @@ import { useState } from 'react'
 import logo from '/uploads/logo.svg'
 
 const LINKS = [
-  { href: '#sobre-mi', label: 'Sobre mí' },
-  { href: '#productos', label: 'Programas' },
-  { href: '#testimonios', label: 'Testimonios' },
+  { href: '/#sobre-mi', label: 'Sobre mí' },
+  { href: '/#productos', label: 'Programas' },
+  { href: '/#testimonios', label: 'Testimonios' },
 ]
 
 export default function Navbar() {
@@ -13,7 +13,7 @@ export default function Navbar() {
 
   return (
     <nav className="nav">
-      <a href="#inicio" className="nav__brand" onClick={close}>
+      <a href="/#inicio" className="nav__brand" onClick={close}>
         <img src={logo} alt="Logo Renacer" className="nav__logo" />
         <span className="nav__title">Renacer</span>
       </a>
@@ -46,7 +46,7 @@ export default function Navbar() {
             {l.label}
           </a>
         ))}
-        <a href="#productos" className="nav__cta" onClick={close}>
+        <a href="/iniciar-ruta" className="nav__cta" onClick={close}>
           Empezar ya
         </a>
       </div>

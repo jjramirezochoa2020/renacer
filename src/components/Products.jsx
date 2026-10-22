@@ -34,7 +34,7 @@ function ProductCard({ product }) {
             <span className="price__currency">USD</span>
           </div>
           <a
-            href="#"
+            href={product.ctaHref || '#'}
             className={`product-card__cta ${product.ctaStyle === 'dark' ? 'btn-dark' : 'btn-primary'}`}
             style={{ boxShadow: 'none' }}
           >

@@ -979,6 +979,205 @@ a {
   color: rgba(191, 139, 110, 0.65);
 }
 
+/* ── Páginas internas (ruta, carrito, ebook) ───────────────────────────────── */
+.page {
+  background: var(--cream);
+}
+.page__inner {
+  max-width: 980px;
+  margin: 0 auto;
+}
+.page__inner--narrow {
+  max-width: 560px;
+}
+.page__card {
+  background: #fff;
+  border: 1px solid rgba(245, 197, 163, 0.45);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 10px 40px rgba(139, 69, 19, 0.06);
+}
+.page__card h3 {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.page__center {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.page__emoji {
+  font-size: 44px;
+}
+.page__title {
+  font-family: var(--serif);
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 600;
+}
+.page__text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.page__steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.page__step {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.page__step p {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.page__step-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--peach);
+  color: var(--terracotta);
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.page__actions {
+  margin-top: 48px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.page__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.page__form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.page__form input[type='text'],
+.page__form input[type='email'] {
+  font: inherit;
+  font-weight: 400;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--sand);
+  background: var(--cream);
+  color: var(--ink);
+}
+.page__form input:focus {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 1px;
+}
+.page__form .page__radio {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  accent-color: var(--terracotta);
+}
+.page__form .btn {
+  align-self: flex-start;
+}
+.page__note {
+  font-size: 13px;
+  color: var(--muted-soft);
+}
+.page__success {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--peach);
+  color: var(--brown);
+  font-weight: 600;
+  line-height: 1.6;
+}
+.cart {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+.cart__summary {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cart__item {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(245, 197, 163, 0.45);
+}
+.cart__thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+.cart__item-title {
+  font-weight: 700;
+  color: var(--ink);
+}
+.cart__item-sub {
+  font-size: 13px;
+  color: var(--muted-soft);
+}
+.cart__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  color: var(--muted);
+}
+.cart__row--total {
+  padding-top: 14px;
+  border-top: 1px solid rgba(245, 197, 163, 0.45);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cart__back {
+  font-size: 14px;
+  color: var(--terracotta);
+  text-decoration: none;
+  font-weight: 600;
+}
+.ebook__cover {
+  min-height: 380px;
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  border: none;
+}
+.ebook__cover-title {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  max-width: 260px;
+}
+
 /* ── Responsive ────────────────────────────────────────────────────────────── */
 @media (max-width: 900px) {
   .section-pad {
@@ -1054,5 +1253,12 @@ a {
   }
   .cta__watermark {
     display: none;
+  }
+  .page__steps,
+  .cart {
+    grid-template-columns: 1fr;
+  }
+  .page__card {
+    padding: 24px;
   }
 }

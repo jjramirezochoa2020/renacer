@@ -2,9 +2,9 @@ import logo from '/uploads/logo.svg'
 import { InstagramIcon, TiktokIcon } from './Icons'
 
 const NAV = [
-  { href: '#sobre-mi', label: 'Sobre mí' },
-  { href: '#productos', label: 'Programas' },
-  { href: '#testimonios', label: 'Testimonios' },
+  { href: '/#sobre-mi', label: 'Sobre mí' },
+  { href: '/#productos', label: 'Programas' },
+  { href: '/#testimonios', label: 'Testimonios' },
 ]
 
 export default function Footer() {

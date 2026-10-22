@@ -46,6 +46,7 @@ export const products = [
     ],
     price: '$XX',
     ctaLabel: 'Quiero este ebook →',
+    ctaHref: '/descargar-ebook',
     ctaStyle: 'primary',
   },
   {
@@ -65,6 +66,7 @@ export const products = [
     ],
     price: '$XX',
     ctaLabel: 'Empezar el curso →',
+    ctaHref: '/carrito',
     ctaStyle: 'dark',
   },
   {
